@@ -8,6 +8,7 @@ import lombok.Setter;
 
 import java.util.List;
 
+@Table(name = "categoria")
 @AllArgsConstructor
 @NoArgsConstructor
 @Getter
